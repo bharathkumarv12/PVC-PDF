@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload PDF</title>
+</head>
+<body>
+<h1>Upload PDF</h1>
+<form method="post" enctype="multipart/form-data">
+    <label>Select PDF:</label>
+    <input type="file" name="pdf" required><br><br>
+    <label>Custom Code (optional):</label>
+    <input type="text" name="code"><br><br>
+    <input type="submit" value="Upload">
+</form>
+<a href="{{ url_for('index') }}">Back to Admin Panel</a>
+</body>
+</html>

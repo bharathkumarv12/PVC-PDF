@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel</title>
+</head>
+<body>
+<h1>PDF Admin Panel</h1>
+<a href="{{ url_for('upload') }}">Upload New PDF</a>
+<h2>Uploaded PDFs</h2>
+<ul>
+    {% for file in files %}
+        <li>{{ file }} - <a href="{{ url_for('download', code=file.replace('.pdf','')) }}">Download</a></li>
+    {% endfor %}
+</ul>
+</body>
+</html>
